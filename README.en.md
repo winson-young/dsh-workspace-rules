@@ -85,7 +85,7 @@ Each workspace retains up to 8 candidates, newest first. Candidates are stored u
 - **DSH loads the rules.** Its built-in loader reads instruction files along the directory chain. It can load both `CLAUDE.local.md` and `CLAUDE.md` from the same directory. The panel edits them separately. Diagnostics report whether `AGENTS.md` and `AGENTS.local.md` exist. Sessions in the same workspace share the rules. Use lint or CI for requirements that need enforcement.
 - **Git checks run on save.** In a Git repository, the plugin attempts to add `CLAUDE.local.md` to the local `.git/info/exclude` when saving local rules. If Git already tracks the file, the plugin refuses to save it. Outside a Git repository, the panel warns and allows the save. In shared mode, the panel warns when Git ignores `CLAUDE.md`.
 - **Load diagnostics and backups.** The panel can compare the rules loaded by a session with the file on disk and show the instruction load chain and Git ignore status. Previous content is backed up to `$DSH_HOME/backups/workspace-rules/` before overwrite.
-- **Supported versions.** DSH `>=0.2.1-rc.5 <0.3.0-0` or `0.3.0-rc.1`. The plugin requires Node.js `>= 20`. Tested on DSH `0.2.1-rc.5` and `0.2.2-rc.1`. The plugin needs no build step or additional runtime dependencies.
+- **Supported versions.** DSH `>=0.2.1-rc.5 <0.3.0-0`, plus all `0.3.0` prereleases and the stable `0.3.0` release. Plugin interfaces were previously verified on `0.2.1-rc.5` and `0.2.2-rc.1`. Link installation and Web configuration checks passed on `0.3.0-alpha.1`, `0.3.0-rc.1`, and `0.3.0-rc.2`. The plugin requires Node.js `>= 20` and needs no build step or additional runtime dependencies.
 
 ## License
 
